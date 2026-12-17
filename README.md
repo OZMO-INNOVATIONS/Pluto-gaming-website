@@ -45,7 +45,7 @@ Here is the folder structure of this app.
 
 <!--- FOLDER_STRUCTURE_START --->
 ```bash
-game-website/
+plutoz-gaming/
   |- public/
   |- src/
     |-- components/
@@ -56,7 +56,10 @@ game-website/
       |--- features.tsx
       |--- footer.tsx
       |--- hero.tsx
+      |--- modals.tsx
       |--- navbar.tsx
+      |--- ozmo-badge.tsx
+      |--- realms.tsx
       |--- rounded-corners.tsx
       |--- story.tsx
     |-- constants/
@@ -68,16 +71,19 @@ game-website/
     |-- main.tsx
     |-- vite-env.d.ts
   |- .gitignore
+  |- .npmrc
   |- .prettierrc
   |- bun.lock
   |- eslint.config.js
   |- index.html
   |- netlify.toml
+  |- package-lock.json
   |- package.json
   |- postcss.config.mjs
   |- tsconfig.app.json
   |- tsconfig.json
   |- tsconfig.node.json
+  |- vercel.json
   |- vite.config.ts
 ```
 <!--- FOLDER_STRUCTURE_END --->
